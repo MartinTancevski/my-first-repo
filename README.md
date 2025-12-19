@@ -1,2 +1,2 @@
 # my-first-repo
-My First ever REpository
+My First ever Repository
